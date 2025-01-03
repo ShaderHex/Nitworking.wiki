@@ -8,8 +8,6 @@ Welcome to the documentation for Nitworking, a powerful and flexible C++ framewo
 - **Achieve more with less effort.**
 - **Easy to setup.**
 
-This framework simplifies tasks such as [example task 1], [example task 2], and [example task 3].
-
 ---
 
 ## **Installation Guide**
