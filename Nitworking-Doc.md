@@ -17,6 +17,24 @@ Nitworking provides easy-to-use functions for socket creation, connection handli
 
 ---
 
+## **Installation**
+
+### Option 1: Manually Adding the Header File
+1. Download or clone the Nitworking repository:
+   ```bash
+   git clone https://github.com/ShaderHex/Nitworking
+   ```
+2. Copy the `nitworking.h` file into your project directory:
+   ```bash
+   cp Nitworking/src/nitworking.h /path/to/your/project/
+   ```
+3. Include it in your project source files:
+   ```cpp
+   #include "nitworking.h"
+   ```
+
+---
+
 ## Functions
 
 ### `initialize_winsock()`
